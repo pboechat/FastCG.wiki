@@ -13,6 +13,10 @@ glslang-tools
 libx11-dev
 libgl1-mesa-dev
 libglu1-mesa-dev
-libvulkan-dev
 libxrender-dev
+```
+
+If selected graphics system is Vulkan:
+```
+libvulkan-dev
 ```
