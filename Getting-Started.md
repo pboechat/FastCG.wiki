@@ -9,6 +9,7 @@ TODO
 Packages to install:
 
 ```
+glslang-tools
 libx11-dev
 libgl1-mesa-dev
 libglu1-mesa-dev
