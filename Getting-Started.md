@@ -13,5 +13,6 @@ glslang-tools
 libx11-dev
 libgl1-mesa-dev
 libglu1-mesa-dev
+libvulkan-dev
 libxrender-dev
 ```
