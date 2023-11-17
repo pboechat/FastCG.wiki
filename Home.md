@@ -1,1 +1,2 @@
-Welcome to the FastCG wiki!
+Table of Content:
+- [[Getting Started|Getting Started]]
