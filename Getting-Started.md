@@ -6,7 +6,7 @@ TODO
 
 ## Linux (Debian)
 
-Packages to install:
+Software packages:
 
 ```
 glslang-tools
@@ -19,4 +19,13 @@ libxrender-dev
 If selected graphics system is Vulkan:
 ```
 libvulkan-dev
+```
+
+## Android
+
+Software packages:
+
+```
+Android SDK 33
+NDK 26.1.10909125
 ```
