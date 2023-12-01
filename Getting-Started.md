@@ -42,6 +42,5 @@ Environment variables:
 ANDROID_HOME = <path_to_sdk>
 NDKROOT = <path_to_ndk>
 JAVA_HOME = <path_to_jdk>
+PATH = ${PATH}:<path_to_adb>
 ```
-
-`<path_to_adb>` must be added to `PATH`
