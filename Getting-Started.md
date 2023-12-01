@@ -1,5 +1,11 @@
 # Setting up the environment
 
+## All platforms
+
+Software packages:
+
+[KTX-Software](https://github.com/KhronosGroup/KTX-Software)
+
 ## Windows
 
 TODO
@@ -21,7 +27,7 @@ If selected graphics system is Vulkan:
 libvulkan-dev
 ```
 
-## Android
+## Android (Cross-compilation)
 
 Software packages:
 
@@ -33,7 +39,9 @@ JDK 1.8+
 
 Environment variables:
 ```
-ANDROID_HOME = path_to_sdk
-NDKROOT = path_to_ndk
-JAVA_HOME = path_to_jdk
+ANDROID_HOME = <path_to_sdk>
+NDKROOT = <path_to_ndk>
+JAVA_HOME = <path_to_jdk>
 ```
+
+`<path_to_adb>` must be added to `PATH`
