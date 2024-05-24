@@ -25,7 +25,7 @@ libxrender-dev
 If selected graphics system is Vulkan:
 ```
 libvulkan-dev
-spirv-cross
+libspirv-cross-c-shared-dev
 ```
 
 ## Android (Cross-compilation)
