@@ -6,6 +6,13 @@ Software packages:
 
 [KTX-Software](https://github.com/KhronosGroup/KTX-Software)
 
+### Linux (Debian)
+
+```
+wget https://github.com/KhronosGroup/KTX-Software/releases/download/v4.3.2/KTX-Software-4.3.2-Linux-arm64.deb && \
+sudo dpkg -i KTX-Software-4.3.2-Linux-arm64.deb
+```
+
 ## Windows
 
 TODO
@@ -15,16 +22,18 @@ TODO
 Software packages:
 
 ```
-glslang-tools
-libx11-dev
-libgl1-mesa-dev
-libglu1-mesa-dev
+sudo apt install \
+glslang-tools \
+libx11-dev \
+libgl1-mesa-dev \
+libglu1-mesa-dev \
 libxrender-dev
 ```
 
 If selected graphics system is Vulkan:
 ```
-libvulkan-dev
+sudo apt install \
+libvulkan-dev \
 libspirv-cross-c-shared-dev
 ```
 
